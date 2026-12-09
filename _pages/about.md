@@ -26,6 +26,6 @@ latest_posts:
 
 Hi!（｡´∀｀）ﾉ
 
-I am a senior undergraduate student at University of Science and Technology of China ([USTC](https://en.ustc.edu.cn/)) and [a member of the School of the Gifted Young](https://en.scgy.ustc.edu.cn/main.htm). Starting in Fall 2026, I will pursue a PhD at the University of Virginia ([UVA](https://www.virginia.edu/)), where I will join the [Hiprel Group](https://wenxiwang.github.io/group.html) under the supervision of Prof. [Wenxi Wang](https://wenxiwang.github.io/).
+I am a first-year PhD student at the University of Virginia ([UVA](https://www.virginia.edu/)), where I work with Prof. [Wenxi Wang](https://wenxiwang.github.io/) in the [Hiprel Group](https://wenxiwang.github.io/group.html). I did my undergraduate studies at the University of Science and Technology of China ([USTC](https://en.ustc.edu.cn/)), where I was a member of the [School of the Gifted Young](https://en.scgy.ustc.edu.cn/main.htm).
 
 My research interests include AI-assisted software engineering, software testing, and LLMs for code. I am especially interested in applying large language models to program analysis, automated testing, and concurrent software reliability.
